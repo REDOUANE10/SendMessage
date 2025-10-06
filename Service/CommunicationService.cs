@@ -61,10 +61,11 @@ namespace MonApiCore.Service
             return messages;
         }
 
-        void ICommunicationService.Send(Message msg)
-        {
-            throw new NotImplementedException();
-        }
+        // void ICommunicationService.Send(string text)
+        // {
+        //     var msg = new Message { Text = text, Priority = Priority.Normal };
+        //     Send(msg).Wait();
+        // }
 
     }
 }

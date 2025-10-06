@@ -4,7 +4,7 @@
     {
         public interface ICommunicationService
         {
-            void Send(Message msg);
+           Task Send(Message msg);
             IEnumerable<Message> GetHistory();
 
 

@@ -1,25 +1,31 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Messagerie\\MonApiCore\\MonApiCore.csproj": {}
+    "C:\\Messagerie\\SendMessage\\MonApiCore.csproj": {}
   },
   "projects": {
-    "C:\\Messagerie\\MonApiCore\\MonApiCore.csproj": {
+    "C:\\Messagerie\\SendMessage\\MonApiCore.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Messagerie\\MonApiCore\\MonApiCore.csproj",
+        "projectUniqueName": "C:\\Messagerie\\SendMessage\\MonApiCore.csproj",
         "projectName": "MonApiCore",
-        "projectPath": "C:\\Messagerie\\MonApiCore\\MonApiCore.csproj",
-        "packagesPath": "C:\\Users\\rizeghouine\\.nuget\\packages\\",
-        "outputPath": "C:\\Messagerie\\MonApiCore\\obj\\",
+        "projectPath": "C:\\Messagerie\\SendMessage\\MonApiCore.csproj",
+        "packagesPath": "C:\\Users\\boudj\\.nuget\\packages\\",
+        "outputPath": "C:\\Messagerie\\SendMessage\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
         "configFilePaths": [
-          "C:\\Users\\rizeghouine\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\boudj\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
           "net9.0"
         ],
         "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -106,7 +112,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.110/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.102/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

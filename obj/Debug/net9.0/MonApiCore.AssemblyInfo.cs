@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MonApiCore")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+90e2f33f4fabc5cab68c05b7e1d85e7a464a79de")]
 [assembly: System.Reflection.AssemblyProductAttribute("MonApiCore")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MonApiCore")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
