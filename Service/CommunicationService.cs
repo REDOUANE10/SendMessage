@@ -7,6 +7,7 @@ using MonApiCore.Security;
 using System.Collections.Generic;
 using System.Threading.Tasks;
 using MonApiCore.SinglR;
+using SendMessage.Interface;
 
 namespace MonApiCore.Service
 {
@@ -18,7 +19,10 @@ namespace MonApiCore.Service
         private readonly string _sfpgKey;
         private readonly IHubContext<TetraHub> _hubContext;
 
-        public CommunicationService(
+        private readonly ICommunicationTransport _transport;
+
+     
+        public CommunicationService(ICommunicationTransport transport,
             IUnitOfWork uow,
             Logger logger,
             AlertManager alertManager,
@@ -30,6 +34,7 @@ namespace MonApiCore.Service
             _alertManager = alertManager;
             _sfpgKey = sfpgOptions.Value.Key;
             _hubContext = hubContext;
+            _transport = transport;
         }
 
         public async Task Send(Message msg)

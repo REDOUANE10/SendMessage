@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Simulateur Talkie Walkie</title>
+  <style>
+    body {
+      font-family: Arial;
+      background: #eee;
+      padding: 40px;
+    }
+
+    #messages {
+      border: 1px solid #aaa;
+      padding: 10px;
+      background: #fff;
+      height: 200px;
+      overflow-y: auto;
+    }
+  </style>
+</head>
+
+<body>
+  <h2>Talkie Walkie TCP/SignalR</h2>
+  <form id="sendForm">
+    <label>ReceiverId: <input type="text" id="receiverId" required></label><br><br>
+    <label>Message: <input type="text" id="msg" required></label><br><br>
+    <label>Priorité:
+      <select id="priority">
+        <option value="Normal">Normal</option>
+        <option value="Height">Height</option>
+        <option value="Urgent">Urgent</option>
+      </select>
+    </label><br><br>
+    <button type="submit">Envoyer</button>
+  </form>
+  <div id="status"></div>
+  <h3>Messages reçus:</h3>
+  <div id="messages"></div>
+
+  <script>
+    // Pour tester l’API HTTP
+    document.getElementById('sendForm').addEventListener('submit', async function (e) {
+      e.preventDefault();
+      const receiverId = document.getElementById('receiverId').value;
+      const text = document.getElementById('msg').value;
+      const priority = document.getElementById('priority').value;
+
+      const formData = new FormData();
+      formData.append("SenderId", "terminal1");
+      formData.append("Sender", "TalkieWalkie");
+      formData.append("Text", text);
+      formData.append("Priority", priority); // <--- enum value exacte !
+      formData.append("ReceiverId", receiverId);
+      formData.append("Type", "text"); // Optionnel, mais nécessaire pour DTO
+      formData.append("IncidentId", "0"); // Optionnel, mais nécessaire pour DTO
+      formData.append("Priority", "Normal"); // ou "Height", "Urgent"
+
+
+      const res = await fetch("/api/communication/sendToUser", {
+        method: "POST",
+        body: formData
+      });
+      document.getElementById('status').innerText = res.ok ? "Message envoyé!" : "Erreur d'envoi";
+    });
+
+    // Affichage des messages reçus via SignalR
+    const connection = new signalR.HubConnectionBuilder().withUrl("/tetraHub").build();
+    connection.on("ReceiveMessage", (message) => {
+      document.getElementById('messages').innerHTML += `<div><b>${message.Sender}:</b> ${message.Text}</div>`;
+    });
+    connection.on("ReceiveUrgentMessage", (message) => {
+      document.getElementById('messages').innerHTML += `<div style="color:red;"><b>URGENT ${message.Sender}:</b> ${message.Text}</div>`;
+    });
+    connection.start();
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/@microsoft/signalr@7.0.5/dist/browser/signalr.min.js"></script>
+</body>
+
+</html>

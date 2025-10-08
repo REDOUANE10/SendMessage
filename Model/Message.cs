@@ -15,11 +15,12 @@ namespace MonApiCore.Model
         public Priority Priority { get; set; }
         public DateTime Timestamp { get; set; }
         public string Type { get; set; } // "text", "image", "audio"
-  
-   
+
         public int? IncidentId { get; set; }
         public string MediaUrl { get; set; } // URL de l'image/audio si présent
-             [JsonIgnore]
+        [JsonIgnore]
         public Incident Incident { get; set; }
+       
+
     }
 }

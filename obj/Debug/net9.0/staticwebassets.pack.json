@@ -1,111 +1,163 @@
 {
   "Files": [
     {
-      "Id": "C:\\Messagerie\\SendMessage\\wwwroot\\uploads\\13f955ef-c3a4-424e-833a-2a807aa52436.png",
+      "Id": "C:\\Chat\\SendMessage\\wwwroot\\Sender.html",
+      "PackagePath": "staticwebassets\\Sender.html"
+    },
+    {
+      "Id": "C:\\Chat\\SendMessage\\wwwroot\\TalkieWalkie.html",
+      "PackagePath": "staticwebassets\\TalkieWalkie.html"
+    },
+    {
+      "Id": "C:\\Chat\\SendMessage\\wwwroot\\uploads\\0b338f67-6238-4555-97d5-33da3b082454.png",
+      "PackagePath": "staticwebassets\\uploads\\0b338f67-6238-4555-97d5-33da3b082454.png"
+    },
+    {
+      "Id": "C:\\Chat\\SendMessage\\wwwroot\\uploads\\13f955ef-c3a4-424e-833a-2a807aa52436.png",
       "PackagePath": "staticwebassets\\uploads\\13f955ef-c3a4-424e-833a-2a807aa52436.png"
     },
     {
-      "Id": "C:\\Messagerie\\SendMessage\\wwwroot\\uploads\\1f24d3ef-da47-4417-bdf8-00f055a04b18.png",
+      "Id": "C:\\Chat\\SendMessage\\wwwroot\\uploads\\14e059f8-5d11-46e5-9104-c029224f8928.png",
+      "PackagePath": "staticwebassets\\uploads\\14e059f8-5d11-46e5-9104-c029224f8928.png"
+    },
+    {
+      "Id": "C:\\Chat\\SendMessage\\wwwroot\\uploads\\1f24d3ef-da47-4417-bdf8-00f055a04b18.png",
       "PackagePath": "staticwebassets\\uploads\\1f24d3ef-da47-4417-bdf8-00f055a04b18.png"
     },
     {
-      "Id": "C:\\Messagerie\\SendMessage\\wwwroot\\uploads\\25099211-e2fb-454d-9c4c-bd3ea5edab3f.png",
+      "Id": "C:\\Chat\\SendMessage\\wwwroot\\uploads\\22a03bd5-438c-44ae-8b74-4f8643ed6733.png",
+      "PackagePath": "staticwebassets\\uploads\\22a03bd5-438c-44ae-8b74-4f8643ed6733.png"
+    },
+    {
+      "Id": "C:\\Chat\\SendMessage\\wwwroot\\uploads\\25099211-e2fb-454d-9c4c-bd3ea5edab3f.png",
       "PackagePath": "staticwebassets\\uploads\\25099211-e2fb-454d-9c4c-bd3ea5edab3f.png"
     },
     {
-      "Id": "C:\\Messagerie\\SendMessage\\wwwroot\\uploads\\33340783-a20f-4873-b0c4-886a6d785f69.png",
+      "Id": "C:\\Chat\\SendMessage\\wwwroot\\uploads\\252e6193-e08e-41f7-8fa3-3f2794bf3520.png",
+      "PackagePath": "staticwebassets\\uploads\\252e6193-e08e-41f7-8fa3-3f2794bf3520.png"
+    },
+    {
+      "Id": "C:\\Chat\\SendMessage\\wwwroot\\uploads\\2ca875ce-d472-44c8-9900-8a3127527509.png",
+      "PackagePath": "staticwebassets\\uploads\\2ca875ce-d472-44c8-9900-8a3127527509.png"
+    },
+    {
+      "Id": "C:\\Chat\\SendMessage\\wwwroot\\uploads\\33151a9c-da6d-4a9d-b73a-0a29af5d2021.png",
+      "PackagePath": "staticwebassets\\uploads\\33151a9c-da6d-4a9d-b73a-0a29af5d2021.png"
+    },
+    {
+      "Id": "C:\\Chat\\SendMessage\\wwwroot\\uploads\\33340783-a20f-4873-b0c4-886a6d785f69.png",
       "PackagePath": "staticwebassets\\uploads\\33340783-a20f-4873-b0c4-886a6d785f69.png"
     },
     {
-      "Id": "C:\\Messagerie\\SendMessage\\wwwroot\\uploads\\3c8ccd97-3bfe-41a3-86a8-868104d8430f.png",
+      "Id": "C:\\Chat\\SendMessage\\wwwroot\\uploads\\3c8ccd97-3bfe-41a3-86a8-868104d8430f.png",
       "PackagePath": "staticwebassets\\uploads\\3c8ccd97-3bfe-41a3-86a8-868104d8430f.png"
     },
     {
-      "Id": "C:\\Messagerie\\SendMessage\\wwwroot\\uploads\\3cd9d18b-01bb-4a38-8bdf-66165c380953.png",
+      "Id": "C:\\Chat\\SendMessage\\wwwroot\\uploads\\3cd9d18b-01bb-4a38-8bdf-66165c380953.png",
       "PackagePath": "staticwebassets\\uploads\\3cd9d18b-01bb-4a38-8bdf-66165c380953.png"
     },
     {
-      "Id": "C:\\Messagerie\\SendMessage\\wwwroot\\uploads\\3f34ea42-7fdb-4c8d-aeb0-01d2d3171a87.png",
+      "Id": "C:\\Chat\\SendMessage\\wwwroot\\uploads\\3d4dfd46-3e75-4ded-9838-3de7d450a3cf.png",
+      "PackagePath": "staticwebassets\\uploads\\3d4dfd46-3e75-4ded-9838-3de7d450a3cf.png"
+    },
+    {
+      "Id": "C:\\Chat\\SendMessage\\wwwroot\\uploads\\3f34ea42-7fdb-4c8d-aeb0-01d2d3171a87.png",
       "PackagePath": "staticwebassets\\uploads\\3f34ea42-7fdb-4c8d-aeb0-01d2d3171a87.png"
     },
     {
-      "Id": "C:\\Messagerie\\SendMessage\\wwwroot\\uploads\\4a95384c-2673-43d4-9083-94816b5cdb83.png",
+      "Id": "C:\\Chat\\SendMessage\\wwwroot\\uploads\\4a95384c-2673-43d4-9083-94816b5cdb83.png",
       "PackagePath": "staticwebassets\\uploads\\4a95384c-2673-43d4-9083-94816b5cdb83.png"
     },
     {
-      "Id": "C:\\Messagerie\\SendMessage\\wwwroot\\uploads\\55797385-88cd-4608-ba10-c079985f0d6e.png",
+      "Id": "C:\\Chat\\SendMessage\\wwwroot\\uploads\\55797385-88cd-4608-ba10-c079985f0d6e.png",
       "PackagePath": "staticwebassets\\uploads\\55797385-88cd-4608-ba10-c079985f0d6e.png"
     },
     {
-      "Id": "C:\\Messagerie\\SendMessage\\wwwroot\\uploads\\6c95e577-6433-4560-9ddb-13b174d5ebe1.png",
+      "Id": "C:\\Chat\\SendMessage\\wwwroot\\uploads\\67e50a8c-cabe-4c05-8d04-fa7049beca36.png",
+      "PackagePath": "staticwebassets\\uploads\\67e50a8c-cabe-4c05-8d04-fa7049beca36.png"
+    },
+    {
+      "Id": "C:\\Chat\\SendMessage\\wwwroot\\uploads\\6c95e577-6433-4560-9ddb-13b174d5ebe1.png",
       "PackagePath": "staticwebassets\\uploads\\6c95e577-6433-4560-9ddb-13b174d5ebe1.png"
     },
     {
-      "Id": "C:\\Messagerie\\SendMessage\\wwwroot\\uploads\\6f2e09b7-0358-479b-aced-e2b22158bbfe.png",
+      "Id": "C:\\Chat\\SendMessage\\wwwroot\\uploads\\6d2c98df-bd48-45ba-8753-08ebfe0904bd.png",
+      "PackagePath": "staticwebassets\\uploads\\6d2c98df-bd48-45ba-8753-08ebfe0904bd.png"
+    },
+    {
+      "Id": "C:\\Chat\\SendMessage\\wwwroot\\uploads\\6f2e09b7-0358-479b-aced-e2b22158bbfe.png",
       "PackagePath": "staticwebassets\\uploads\\6f2e09b7-0358-479b-aced-e2b22158bbfe.png"
     },
     {
-      "Id": "C:\\Messagerie\\SendMessage\\wwwroot\\uploads\\74e2e998-ea3b-4e5c-b5ac-a049301904b0.png",
+      "Id": "C:\\Chat\\SendMessage\\wwwroot\\uploads\\74e2e998-ea3b-4e5c-b5ac-a049301904b0.png",
       "PackagePath": "staticwebassets\\uploads\\74e2e998-ea3b-4e5c-b5ac-a049301904b0.png"
     },
     {
-      "Id": "C:\\Messagerie\\SendMessage\\wwwroot\\uploads\\784b4f91-7b57-4297-acfd-189318918d9e.png",
+      "Id": "C:\\Chat\\SendMessage\\wwwroot\\uploads\\784b4f91-7b57-4297-acfd-189318918d9e.png",
       "PackagePath": "staticwebassets\\uploads\\784b4f91-7b57-4297-acfd-189318918d9e.png"
     },
     {
-      "Id": "C:\\Messagerie\\SendMessage\\wwwroot\\uploads\\805d5b8c-796e-4f3c-9059-a1f219414008.png",
+      "Id": "C:\\Chat\\SendMessage\\wwwroot\\uploads\\805d5b8c-796e-4f3c-9059-a1f219414008.png",
       "PackagePath": "staticwebassets\\uploads\\805d5b8c-796e-4f3c-9059-a1f219414008.png"
     },
     {
-      "Id": "C:\\Messagerie\\SendMessage\\wwwroot\\uploads\\87a76621-0c79-4fd0-926a-948ab8a4009c.png",
+      "Id": "C:\\Chat\\SendMessage\\wwwroot\\uploads\\87a76621-0c79-4fd0-926a-948ab8a4009c.png",
       "PackagePath": "staticwebassets\\uploads\\87a76621-0c79-4fd0-926a-948ab8a4009c.png"
     },
     {
-      "Id": "C:\\Messagerie\\SendMessage\\wwwroot\\uploads\\8c344e87-2f69-4b9a-bd7d-cdd39d9a0df0.png",
+      "Id": "C:\\Chat\\SendMessage\\wwwroot\\uploads\\8c344e87-2f69-4b9a-bd7d-cdd39d9a0df0.png",
       "PackagePath": "staticwebassets\\uploads\\8c344e87-2f69-4b9a-bd7d-cdd39d9a0df0.png"
     },
     {
-      "Id": "C:\\Messagerie\\SendMessage\\wwwroot\\uploads\\93660bb8-c957-4146-b5e3-c9d646dd2e61.png",
+      "Id": "C:\\Chat\\SendMessage\\wwwroot\\uploads\\93660bb8-c957-4146-b5e3-c9d646dd2e61.png",
       "PackagePath": "staticwebassets\\uploads\\93660bb8-c957-4146-b5e3-c9d646dd2e61.png"
     },
     {
-      "Id": "C:\\Messagerie\\SendMessage\\wwwroot\\uploads\\abc4eb69-8aa8-4954-b909-e1bb86053b42.png",
+      "Id": "C:\\Chat\\SendMessage\\wwwroot\\uploads\\abc4eb69-8aa8-4954-b909-e1bb86053b42.png",
       "PackagePath": "staticwebassets\\uploads\\abc4eb69-8aa8-4954-b909-e1bb86053b42.png"
     },
     {
-      "Id": "C:\\Messagerie\\SendMessage\\wwwroot\\uploads\\bd3297c5-c918-4189-8c60-5a2b3d74ae0e.png",
+      "Id": "C:\\Chat\\SendMessage\\wwwroot\\uploads\\af2867d0-a4a6-481a-aa92-ef9f9ddc3d0c.png",
+      "PackagePath": "staticwebassets\\uploads\\af2867d0-a4a6-481a-aa92-ef9f9ddc3d0c.png"
+    },
+    {
+      "Id": "C:\\Chat\\SendMessage\\wwwroot\\uploads\\bd3297c5-c918-4189-8c60-5a2b3d74ae0e.png",
       "PackagePath": "staticwebassets\\uploads\\bd3297c5-c918-4189-8c60-5a2b3d74ae0e.png"
     },
     {
-      "Id": "C:\\Messagerie\\SendMessage\\wwwroot\\uploads\\be3cfc05-abc0-4f2f-be2e-28fa8f66ac3d.png",
+      "Id": "C:\\Chat\\SendMessage\\wwwroot\\uploads\\be3cfc05-abc0-4f2f-be2e-28fa8f66ac3d.png",
       "PackagePath": "staticwebassets\\uploads\\be3cfc05-abc0-4f2f-be2e-28fa8f66ac3d.png"
     },
     {
-      "Id": "C:\\Messagerie\\SendMessage\\wwwroot\\uploads\\c78e7d9e-c69d-420b-bc45-6e13fe0f28cf.png",
+      "Id": "C:\\Chat\\SendMessage\\wwwroot\\uploads\\c78e7d9e-c69d-420b-bc45-6e13fe0f28cf.png",
       "PackagePath": "staticwebassets\\uploads\\c78e7d9e-c69d-420b-bc45-6e13fe0f28cf.png"
     },
     {
-      "Id": "C:\\Messagerie\\SendMessage\\wwwroot\\uploads\\d9a3c500-7f2f-4d55-ab5e-90b1d2b7a98c.png",
+      "Id": "C:\\Chat\\SendMessage\\wwwroot\\uploads\\d9a3c500-7f2f-4d55-ab5e-90b1d2b7a98c.png",
       "PackagePath": "staticwebassets\\uploads\\d9a3c500-7f2f-4d55-ab5e-90b1d2b7a98c.png"
     },
     {
-      "Id": "C:\\Messagerie\\SendMessage\\wwwroot\\uploads\\dda566cd-519d-486c-877e-df1ed512fb1f.png",
+      "Id": "C:\\Chat\\SendMessage\\wwwroot\\uploads\\dda566cd-519d-486c-877e-df1ed512fb1f.png",
       "PackagePath": "staticwebassets\\uploads\\dda566cd-519d-486c-877e-df1ed512fb1f.png"
     },
     {
-      "Id": "C:\\Messagerie\\SendMessage\\wwwroot\\uploads\\df3ea085-64aa-43eb-8294-2e0a464da64b.png",
+      "Id": "C:\\Chat\\SendMessage\\wwwroot\\uploads\\df3ea085-64aa-43eb-8294-2e0a464da64b.png",
       "PackagePath": "staticwebassets\\uploads\\df3ea085-64aa-43eb-8294-2e0a464da64b.png"
     },
     {
-      "Id": "C:\\Messagerie\\SendMessage\\wwwroot\\uploads\\effbcfa7-795b-4744-9e96-42fe8126871f.png",
+      "Id": "C:\\Chat\\SendMessage\\wwwroot\\uploads\\ef965690-98f5-4334-9960-b9a8256b350f.png",
+      "PackagePath": "staticwebassets\\uploads\\ef965690-98f5-4334-9960-b9a8256b350f.png"
+    },
+    {
+      "Id": "C:\\Chat\\SendMessage\\wwwroot\\uploads\\effbcfa7-795b-4744-9e96-42fe8126871f.png",
       "PackagePath": "staticwebassets\\uploads\\effbcfa7-795b-4744-9e96-42fe8126871f.png"
     },
     {
-      "Id": "C:\\Messagerie\\SendMessage\\wwwroot\\uploads\\fce42ba9-56d1-4218-9f81-2b3090a0bf7e.png",
+      "Id": "C:\\Chat\\SendMessage\\wwwroot\\uploads\\fce42ba9-56d1-4218-9f81-2b3090a0bf7e.png",
       "PackagePath": "staticwebassets\\uploads\\fce42ba9-56d1-4218-9f81-2b3090a0bf7e.png"
     },
     {
-      "Id": "C:\\Messagerie\\SendMessage\\wwwroot\\ws-test.html",
+      "Id": "C:\\Chat\\SendMessage\\wwwroot\\ws-test.html",
       "PackagePath": "staticwebassets\\ws-test.html"
     },
     {

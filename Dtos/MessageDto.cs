@@ -11,6 +11,8 @@ namespace MonApiCore.Dtos
     public Priority Priority { get; set; }
     public int? IncidentId { get; set; }
     public IFormFile File { get; set; }
+    public string ReceiverId { get; set; }
+    
 
   }
 }
