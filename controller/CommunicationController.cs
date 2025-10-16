@@ -124,6 +124,6 @@ namespace MonApiCore.controller
             return Ok(result ? "Envoyé!" : "Erreur d'envoi");
         }
 
-        //test
+        //Test
     }
 }
