@@ -123,5 +123,7 @@ namespace MonApiCore.controller
             var result = await _serialTransport.SendAsync(message);
             return Ok(result ? "Envoyé!" : "Erreur d'envoi");
         }
+
+        //Test
     }
 }
